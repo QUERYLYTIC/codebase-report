@@ -23,7 +23,8 @@ only. It has no code in it. You need no API key.
    into the report buyers read.
 5. **Wait.** The tool makes the report, the agent writes the description from names and
    counts, and the tool adds it and rebuilds the PDF, Excel and zip.
-6. **Review the report** before sharing the zip. Use a codercops upload address if one was provided.
+6. **Review the report** before sharing the zip, then upload it in the
+   [CODERCOPS upload form](https://forms.gle/z37yFJ7kutWVeEAV7). The agent gives you the same link at the end.
 
 ## Is it safe?
 

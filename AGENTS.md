@@ -62,8 +62,8 @@ You drive it in the terminal. You do not use the browser page.
    the report for leaks, and rebuilds the PDF, Excel and zip. If it says an answer is
    unusable, fix `ai-answer.txt` as it says and run it again.
 9. **Hand over.** Tell the person the zip path it printed and that they should look the
-   report over before sharing it. If codercops provided an upload address, tell them to
-   use that address. Then stop.
+   report over before sharing it, then upload it in the CODERCOPS form at
+   https://forms.gle/z37yFJ7kutWVeEAV7 (the finish step prints the same link). Then stop.
 
 The browser page (`codebase-report ui`, or double-clicking the app) is for people with no
 agent. You do not need it.

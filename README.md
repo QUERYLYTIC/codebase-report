@@ -16,8 +16,8 @@ suggested sample of about 10% of the tokens, spread across languages. The page a
 an AI description (names and counts only) and GitHub pull request and issue counts by
 default; each skips itself with a note when there is no key or GitHub login. When
 it is done, download the zip (named after your folder, for example `payments-api-codebase-report.zip`) and review it before sharing, then upload it in the form (see
-[Send the report](#send-the-report)). The page shows an upload button only in a build made with the
-form address: `UPLOAD_URL=https://forms.gle/z37yFJ7kutWVeEAV7 sh build.sh`. The page only runs on your computer (127.0.0.1) and needs a private
+[Send the report](#send-the-report)). The page's Open the upload form button opens it. To point the
+button at another form, build with `UPLOAD_URL=https://... sh build.sh`. The page only runs on your computer (127.0.0.1) and needs a private
 token, so no website can use it. Or run `codebase-report ui`.
 
 Command line, for people who prefer it:

@@ -15,9 +15,10 @@ import (
 
 const version = "0.7.8"
 
-// defaultUploadURL optionally links to an upload form. Set it when building:
-// go build -ldflags "-X main.defaultUploadURL=https://...".
-var defaultUploadURL = ""
+// defaultUploadURL is the CODERCOPS upload form that the page and the agent flow
+// point to. To use another form, build with
+// -ldflags "-X main.defaultUploadURL=https://...".
+var defaultUploadURL = "https://forms.gle/z37yFJ7kutWVeEAV7"
 
 type options struct {
 	root             string
